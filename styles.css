@@ -288,29 +288,9 @@ h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
 .timeline h4 { font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.25; }
 .timeline h4 + p { margin-top: 8px; color: var(--graphite); max-width: 38em; }
 
-/* ---------- photo strip ---------- */
-
-.strip {
-  display: grid;
-  grid-template-columns: 1fr 1.15fr .8fr 1fr 1.15fr;
-  align-items: end;
-  gap: clamp(10px, 1.6vw, 24px);
-  padding: 0 var(--gutter);
-  max-width: 1600px;
-  margin: 0 auto;
-}
-.strip figure { overflow: hidden; border-radius: 6px; }
-.strip figure.arch { border-radius: 999px 999px 0 0; }
-.strip img { width: 100%; height: 100%; object-fit: cover; }
-.s1 { aspect-ratio: 2 / 3; }
-.s2 { aspect-ratio: 2 / 3.3; }
-.s3 { aspect-ratio: 3 / 4; }
-.s4 { aspect-ratio: 2 / 3; }
-.s5 { aspect-ratio: 2 / 3.6; }
-.s3 { background: var(--blush); }
-
 /* ---------- writing ---------- */
 
+.writing { padding-top: 0; }
 .papers { border-top: 2px solid var(--ink); }
 .papers a {
   display: grid;
@@ -443,8 +423,6 @@ h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
   color: var(--pink-hi);
   max-width: 7ch;
 }
-.foot-photo { width: clamp(120px, 16vw, 220px); aspect-ratio: 2 / 3; flex: none; }
-.foot-photo img { object-position: 50% 20%; }
 .footer-cols {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px;
   padding: clamp(40px, 5vw, 56px) 0;
@@ -466,8 +444,6 @@ h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
   .about-facts { margin-top: 0; }
   .papers a { grid-template-columns: 1fr; }
   .paper-kind { order: -1; }
-  .strip { grid-template-columns: repeat(5, 46vw); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
-  .strip figure { scroll-snap-align: start; }
 }
 
 @media (max-width: 720px) {
@@ -488,5 +464,4 @@ h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
   .stats { gap: 28px; }
   .footer-top { flex-direction: column; align-items: start; }
   .footer-cols { grid-template-columns: 1fr; }
-  .strip { grid-template-columns: repeat(5, 64vw); }
 }
